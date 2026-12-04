@@ -348,7 +348,7 @@
     <string name="background_satellite">Satellite</string>
     <string name="background_wind">Wind flow map</string>
     <string name="wind_legend_title">Wind speed</string>
-    <string name="toast_satellite_unavailable">No satellite coverage here \u2014 falling back to the default background. Coverage is the Americas, Atlantic and Pacific; there\'s a gap through the Middle East, China and Southeast Asia where no free source is available.</string>
+    <string name="toast_satellite_unavailable">No satellite coverage here \u2014 falling back to the default background. Coverage is the Americas, Atlantic, Pacific, Europe, Africa and the Middle East; there\'s a gap through India, China and Southeast Asia where no free source is available.</string>
 
     <string name="setting_pack_title">Wallpaper pack</string>
     <string name="setting_pack_refresh_title">Refresh pack list</string>
