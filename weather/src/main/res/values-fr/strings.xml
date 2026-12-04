@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plugin_name">Weather Wallpaper</string>
+    <string name="plugin_description">Affiche les conditions actuelles et les températures maximale et minimale du jour en fond d\'écran de votre launcher. Données Open-Meteo.</string>
+
+    <string name="projectivy_not_installed">Attention, ce plugin nécessite Projectivy Launcher, qui ne semble pas installé.</string>
+
+    <string name="settings">Réglages</string>
+    <string name="category_location">Localisation</string>
+    <string name="category_location_desc">Lieu de la météo, lieux enregistrés, unités</string>
+    <string name="category_appearance">Apparence</string>
+    <string name="category_appearance_desc">Arrière-plan, radar, packs, style de carte, couleurs</string>
+    <string name="category_weather">Infos météo</string>
+    <string name="category_weather_desc">Panneaux affichés : prévisions, alertes, qualité de l\'air et plus</string>
+    <string name="category_clock">Horloge</string>
+    <string name="category_clock_desc">Afficher une horloge et choisir son apparence</string>
+    <string name="category_screen">Écran et disposition</string>
+    <string name="category_screen_desc">Limitation du marquage de l\'écran, adaptation à votre rangée d\'applis, mise en veille</string>
+    <string name="category_experimental">Expérimental</string>
+    <string name="category_experimental_desc">Options d\'animation non éprouvées, désactivées par défaut</string>
+    <string name="category_demo">Mode démo</string>
+    <string name="category_demo_desc">Masquer votre position pour les captures d\'écran</string>
+    <string name="category_housekeeping">Maintenance</string>
+    <string name="category_housekeeping_desc">Actualisation, mises à jour et rapport de débogage</string>
+
+    <string name="detail_feels_like">Ressenti %1$d°</string>
+    <string name="detail_high_low">Max %1$d°  Min %2$d°</string>
+    <string name="detail_wind">Vent %1$d</string>
+    <string name="detail_wind_dir">Vent %1$d %2$s</string>
+    <string name="yesterday_warmer">%1$d° de plus qu\'hier</string>
+    <string name="yesterday_cooler">%1$d° de moins qu\'hier</string>
+    <string name="stat_humidity">Humidité %1$d%%</string>
+    <string name="stat_uv">UV %1$d</string>
+    <string name="stat_dew">Rosée %1$d°</string>
+    <string name="stat_visibility">Visibilité %1$s</string>
+    <string name="sun_sunrise">Lever %1$s</string>
+    <string name="sun_sunset">Coucher %1$s</string>
+    <string name="sun_daylight_left_hm">Encore %1$d h %2$d min de jour</string>
+    <string name="sun_daylight_left_m">Encore %1$d min de jour</string>
+    <string name="update_available_notice">Mise à jour disponible · v%1$s</string>
+    <string name="last_updated_label">Mis à jour %1$s</string>
+
+    <string name="nowcast_rain_shortly">Pluie imminente</string>
+    <string name="nowcast_snow_shortly">Neige imminente</string>
+    <string name="nowcast_rain_in">Pluie dans environ %1$d min</string>
+    <string name="nowcast_snow_in">Neige dans environ %1$d min</string>
+    <string name="nowcast_easing_shortly">Amélioration imminente</string>
+    <string name="nowcast_rain_easing_in">Pluie en baisse d\'intensité dans environ %1$d min</string>
+    <string name="nowcast_snow_easing_in">Neige en baisse d\'intensité dans environ %1$d min</string>
+    <string name="nowcast_rain_continuing">Pluie persistante</string>
+    <string name="nowcast_snow_continuing">Neige persistante</string>
+
+    <string name="compass_n">N</string>
+    <string name="compass_nne">NNE</string>
+    <string name="compass_ne">NE</string>
+    <string name="compass_ene">ENE</string>
+    <string name="compass_e">E</string>
+    <string name="compass_ese">ESE</string>
+    <string name="compass_se">SE</string>
+    <string name="compass_sse">SSE</string>
+    <string name="compass_s">S</string>
+    <string name="compass_ssw">SSO</string>
+    <string name="compass_sw">SO</string>
+    <string name="compass_wsw">OSO</string>
+    <string name="compass_w">O</string>
+    <string name="compass_wnw">ONO</string>
+    <string name="compass_nw">NO</string>
+    <string name="compass_nnw">NNO</string>
+
+    <string name="world_watch_header">VEILLE MÉTÉO MONDIALE</string>
+    <string name="world_watch_alert_chip">ALERTE %1$s</string>
+
+    <string name="aqi_good">Bonne</string>
+    <string name="aqi_moderate">Modérée</string>
+    <string name="aqi_unhealthy_sensitive">Mauvaise pour les personnes sensibles</string>
+    <string name="aqi_unhealthy">Mauvaise</string>
+    <string name="aqi_very_unhealthy">Très mauvaise</string>
+    <string name="aqi_hazardous">Dangereuse</string>
+    <string name="aqi_alert_line">Qualité de l\'air : %1$s · AQI %2$d</string>
+    <string name="pollen_very_high">très élevé</string>
+    <string name="pollen_high">élevé</string>
+    <string name="pollen_moderate">modéré</string>
+    <string name="pollen_line">Pollen de %1$s : %2$s</string>
+    <string name="pollen_alder">aulne</string>
+    <string name="pollen_birch">bouleau</string>
+    <string name="pollen_grass">graminées</string>
+    <string name="pollen_mugwort">armoise</string>
+    <string name="pollen_olive">olivier</string>
+    <string name="pollen_ragweed">ambroisie</string>
+
+    <string name="aurora_likely">Aurore probable cette nuit · Kp %1$s</string>
+    <string name="aurora_possible">Aurore possible cette nuit · Kp %1$s</string>
+    <string name="aurora_possible_far_north">Aurore possible dans l\'extrême nord · Kp %1$s</string>
+    <string name="marine_waves">Vagues %1$s, %2$s</string>
+
+    <string name="adv_ice">Verglas possible — prudence sur les routes</string>
+    <string name="adv_hard_freeze">Gel intense cette nuit</string>
+    <string name="adv_frost">Gelée probable cette nuit</string>
+    <string name="adv_uv_very_high">Indice UV très élevé aujourd\'hui · indice %1$d</string>
+    <string name="adv_uv_high">Indice UV élevé aujourd\'hui · indice %1$d</string>
+    <string name="adv_very_windy">Vent très fort · %1$s</string>
+    <string name="adv_windy">Venteux aujourd\'hui</string>
+    <string name="adv_oppressive">Chaleur oppressante — pensez à bien vous hydrater</string>
+    <string name="adv_bitter_cold">Froid mordant — protégez votre peau</string>
+    <string name="adv_dry_until">Temps sec jusqu\'à environ %1$s</string>
+    <string name="adv_drying_day">Bonne journée pour sécher le linge</string>
+    <string name="adv_muggy">Lourd</string>
+    <string name="adv_humid">Humide</string>
+
+    <string name="wx_clear">Dégagé</string>
+    <string name="wx_mainly_clear">Peu nuageux</string>
+    <string name="wx_partly_cloudy">Partiellement nuageux</string>
+    <string name="wx_overcast">Couvert</string>
+    <string name="wx_fog">Brouillard</string>
+    <string name="wx_drizzle">Bruine</string>
+    <string name="wx_freezing_drizzle">Bruine verglaçante</string>
+    <string name="wx_rain">Pluie</string>
+    <string name="wx_freezing_rain">Pluie verglaçante</string>
+    <string name="wx_snow">Neige</string>
+    <string name="wx_snow_grains">Grains de neige</string>
+    <string name="wx_rain_showers">Averses</string>
+    <string name="wx_snow_showers">Averses de neige</string>
+    <string name="wx_thunderstorm">Orage</string>
+    <string name="wx_thunderstorm_hail">Orage et grêle</string>
+
+    <string name="setting_latitude_title">Latitude</string>
+    <string name="setting_longitude_title">Longitude</string>
+    <string name="setting_place_title">Nom du lieu</string>
+    <string name="setting_add_location_title">Ajouter un autre lieu</string>
+    <string name="setting_add_location_desc">Saisissez une commune à ajouter à la rotation</string>
+    <string name="setting_find_location_title">Trouver ma position</string>
+    <string name="setting_find_location_desc">Saisissez votre commune pour l\'utiliser comme position</string>
+    <string name="locations_searching">Recherche…</string>
+    <string name="locations_no_match">Aucun résultat pour \"%1$s\"</string>
+    <plurals name="locations_matches_below">
+        <item quantity="one">%1$d résultat ci-dessous — sélectionnez-le</item>
+        <item quantity="other">%1$d résultats ci-dessous — sélectionnez-en un</item>
+    </plurals>
+    <string name="locations_added">%1$s ajouté</string>
+    <string name="locations_duplicate">%1$s est déjà enregistré</string>
+    <string name="setting_locations_title">Lieux enregistrés</string>
+    <string name="locations_none">Aucun — uniquement votre position principale</string>
+    <string name="locations_count">%1$d lieu(x) supplémentaire(s)</string>
+    <string name="locations_row_hint">Lieu enregistré — sélectionnez pour afficher les options</string>
+    <string name="locations_use">Utiliser comme ma position</string>
+    <string name="locations_result_add">Ajouter à la rotation</string>
+    <string name="locations_row_open">Options ci-dessous — sélectionnez à nouveau pour fermer</string>
+    <string name="locations_remove">Supprimer</string>
+    <string name="locations_set">Position définie sur %1$s</string>
+    <string name="locations_removed">%1$s supprimé</string>
+    <string name="setting_cycle_title">Alterner entre les lieux</string>
+    <string name="cycle_off">Désactivé — position principale uniquement</string>
+    <string name="cycle_alternate">Lentement — environ toutes les 30 minutes</string>
+    <string name="cycle_every">À chaque actualisation — environ toutes les 15 minutes</string>
+
+    <string name="setting_units_title">Utiliser les unités métriques</string>
+    <string name="setting_burn_in_title">Limiter le marquage de l\'écran</string>
+    <string name="setting_burn_in_desc">Décale régulièrement le panneau et l\'horloge de quelques pixels. Activé par défaut — utile sur les écrans OLED et plasma, imperceptible sur les autres.</string>
+
+    <string name="setting_nowcast_title">Début et fin des précipitations</string>
+    <string name="setting_nowcast_desc">Affiche « pluie dans 25 min » quand des précipitations sont imminentes</string>
+
+    <string name="setting_advisories_title">Conseils pratiques</string>
+    <string name="setting_advisories_desc">Messages comme « gelée probable cette nuit », « temps sec jusqu\'à 16 h » ou « bonne journée pour sécher le linge »</string>
+    <string name="setting_yesterday_title">Comparer à hier</string>
+    <string name="setting_yesterday_desc">Ajoute l\'écart de température entre aujourd\'hui et hier</string>
+    <string name="setting_air_title">Qualité de l\'air et pollens</string>
+    <string name="setting_air_desc">Ajoute l\'AQI à la ligne de statistiques, et un avertissement quand la qualité de l\'air est mauvaise. Pollens si disponibles.</string>
+    <string name="setting_marine_title">Conditions maritimes</string>
+    <string name="setting_marine_desc">Hauteur et période des vagues, si une étendue d\'eau assez grande se trouve à proximité — océan, mer ou grand lac</string>
+    <string name="setting_last_updated_title">Afficher l\'heure de dernière mise à jour</string>
+    <string name="setting_last_updated_desc">Une petite ligne « Mis à jour H:MM » indiquant quand l\'image affichée a réellement été générée, à l\'heure locale du lieu</string>
+    <string name="setting_aurora_title">Veille aurores</string>
+    <string name="setting_aurora_desc">Une ligne quand l\'indice K rend une aurore plausible à votre latitude</string>
+    <string name="setting_safe_radar_title">Radar adapté au daltonisme</string>
+    <string name="setting_safe_radar_desc">Modifie les couleurs du radar pour distinguer les fortes pluies des faibles</string>
+
+    <string name="setting_alerts_title">Alertes météo sévères</string>
+    <string name="setting_alerts_desc">Bandeau pour les alertes NWS en cours (États-Unis uniquement)</string>
+    <string name="setting_experimental_title">Fonctions expérimentales</string>
+    <string name="setting_experimental_desc">Affiche les options d\'animation. Elles encodent une courte vidéo, ce qui peut empêcher le lancement de l\'économiseur d\'écran tant qu\'elles sont actives — constaté sur au moins un appareil. Tout revient à un fond d\'écran fixe en cas d\'échec.</string>
+
+    <string name="setting_precip_title">Animer pluie et neige</string>
+    <string name="setting_precip_desc">Pluie ou neige qui tombe sur l\'arrière-plan par temps humide. Encode une courte vidéo — peut empêcher le lancement de l\'économiseur d\'écran pendant l\'affichage.</string>
+    <string name="setting_animate_title">Animer le radar</string>
+    <string name="setting_animate_wind_title">Animer le vent</string>
+    <string name="setting_animate_wind_desc">Déplace les traînées le long du flux sur l\'arrière-plan Carte des flux de vent. Encode une courte vidéo, la préparation prend donc quelques secondes — peut empêcher le lancement de l\'économiseur d\'écran pendant l\'affichage.</string>
+    <string name="setting_wind_precip_title">Pluie et neige sur la carte des vents</string>
+    <string name="setting_wind_precip_desc">Dessine le dernier radar par-dessus les traînées de vent. Image fixe, sans vidéo. S\'applique à l\'arrière-plan Carte des flux de vent.</string>
+    <string name="setting_animate_desc">Boucle sur les deux dernières heures de précipitations, sur l\'arrière-plan Radar en direct ou Carte des flux de vent. Encode une courte vidéo, la préparation prend donc quelques secondes — peut empêcher le lancement de l\'économiseur d\'écran pendant l\'affichage.</string>
+    <string name="toast_animate_needs_radar">Choisissez l\'arrière-plan Radar en direct ou Carte des flux de vent pour voir l\'effet</string>
+    <string name="toast_needs_wind_background">Choisissez l\'arrière-plan Carte des flux de vent pour voir l\'effet</string>
+
+    <string name="setting_hourly_title">Afficher les prévisions horaires</string>
+    <string name="setting_hourly_desc">Les 6 prochaines heures avec température et risque de pluie</string>
+    <string name="setting_daily_title">Afficher les prévisions quotidiennes</string>
+    <string name="setting_daily_desc">Les 5 prochains jours avec maximales et minimales</string>
+    <string name="setting_stats_title">Afficher des statistiques supplémentaires</string>
+    <string name="setting_stats_desc">Humidité, UV, point de rosée, visibilité, pression</string>
+    <string name="setting_sun_title">Afficher les heures du soleil</string>
+    <string name="setting_sun_desc">Lever, coucher et durée de jour restante</string>
+
+    <string name="setting_world_title">Veille météo mondiale</string>
+    <string name="world_off">Désactivée — météo locale uniquement</string>
+    <string name="world_occasional">Occasionnelle — environ toutes les heures</string>
+    <string name="world_frequent">Fréquente — environ toutes les 30 minutes</string>
+
+    <string name="setting_theme_title">Thème jour / nuit</string>
+    <string name="theme_auto">Automatique — suit le lever et le coucher du soleil</string>
+    <string name="theme_day">Toujours clair</string>
+    <string name="theme_night">Toujours sombre</string>
+
+    <string name="setting_labels_title">Noms de lieux sur le radar</string>
+    <string name="labels_off">Aucun</string>
+    <string name="labels_few">Peu — grandes villes uniquement</string>
+    <string name="labels_balanced">Équilibré</string>
+    <string name="labels_many">Beaucoup — y compris les petites communes</string>
+
+    <string name="setting_basemap_title">URL de tuiles de fond de carte personnalisé</string>
+    <string name="basemap_unset">Carte intégrée (côtes et frontières)</string>
+    <string name="setting_basemap_attr_title">Mention de crédit du fond de carte</string>
+    <string name="basemap_attr_unset">Non défini</string>
+    <string name="toast_osm_not_permitted">La politique d\'OpenStreetMap n\'autorise pas l\'usage de ses tuiles par une appli — les requêtes seront bloquées</string>
+
+    <string name="setting_clock_title">Afficher une horloge</string>
+    <string name="setting_clock_desc">Affiche l\'heure sur le fond d\'écran. Redessinée chaque minute pour rester exacte, ce qui peut gêner le lancement de l\'économiseur d\'écran.</string>
+    <string name="setting_clock_position_title">Position de l\'horloge</string>
+    <string name="clock_pos_top_right">En haut à droite</string>
+    <string name="clock_pos_top_centre">En haut au centre</string>
+    <string name="clock_pos_with_panel">Au-dessus du nom du lieu</string>
+
+    <string name="setting_clock_size_title">Taille de l\'horloge</string>
+    <string name="clock_size_small">Petite</string>
+    <string name="clock_size_medium">Moyenne</string>
+    <string name="clock_size_large">Grande — la plus lisible de loin</string>
+
+    <string name="setting_clock_style_title">Style de l\'horloge</string>
+    <string name="clock_style_light">Numérique, fin</string>
+    <string name="clock_style_bold">Numérique, gras</string>
+    <string name="clock_style_analogue">Analogique — à associer à Grande</string>
+
+    <string name="setting_clock_hours_title">Format de l\'heure</string>
+    <string name="clock_hours_system">Selon le système</string>
+    <string name="clock_hours_12">12 heures</string>
+    <string name="clock_hours_24">24 heures</string>
+
+    <string name="setting_clock_date_title">Afficher la date sous l\'horloge</string>
+    <string name="setting_clock_date_desc">Ajoute le jour de la semaine et la date</string>
+    <string name="toast_clock_hint">Désactivez l\'horloge de Projectivy dans Apparence, sinon vous en verrez deux</string>
+
+    <string name="setting_safe_area_title">Début de votre rangée d\'applis</string>
+    <string name="setting_safe_area_desc">À %1$d%% de la hauteur de l\'écran</string>
+    <string name="safe_area_option">%1$d%%</string>
+    <string name="safe_area_hint_tall">Pour les rangées d\'applis hautes ou doublées</string>
+    <string name="safe_area_hint_default">Correspond à la disposition standard de Projectivy</string>
+    <string name="safe_area_hint_short">Pour une rangée d\'applis compacte ou masquée</string>
+
+    <string name="setting_idle_full_title">Utiliser tout l\'écran en veille</string>
+    <string name="setting_idle_full_desc">Une fois le launcher inactif, plus rien ne recouvre le fond d\'écran : les prévisions peuvent occuper tout le cadre</string>
+
+    <string name="setting_scale_title">Taille de l\'affichage</string>
+    <string name="setting_scale_desc">%1$d%%</string>
+    <string name="scale_option">%1$d%%</string>
+    <string name="scale_hint_small">Plus de place pour l\'arrière-plan</string>
+    <string name="scale_hint_default">Par défaut</string>
+    <string name="scale_hint_large">Peut masquer les bandeaux de prévisions</string>
+
+    <string name="setting_holiday_title">Thèmes de fêtes</string>
+    <string name="holiday_off">Désactivés</string>
+    <string name="holiday_none">Activés — aucune fête proche</string>
+    <string name="holiday_active">Activés — %1$s</string>
+
+    <string name="setting_demo_title">Mode démo</string>
+    <string name="setting_demo_desc">Masquer votre position pour les captures d\'écran et les démos</string>
+    <string name="setting_demo_label_title">Libellé de démo</string>
+    <string name="default_demo_label">Météo</string>
+    <string name="toast_demo_radar_warning">La carte affiche toujours votre région — la carte elle-même la révèle</string>
+
+    <string name="setting_report_title">Créer un rapport de débogage</string>
+    <string name="setting_report_desc">Enregistre un fichier de diagnostic expurgé que vous pouvez joindre à un ticket</string>
+    <string name="setting_support_title">Soutenir ce projet</string>
+    <string name="setting_support_desc">Un QR code et un lien, si vous souhaitez dire merci</string>
+    <string name="support_screen_desc">Scannez avec votre téléphone ou rendez-vous sur %1$s</string>
+    <string name="done">Terminé</string>
+    <string name="report_working">Collecte en cours…</string>
+    <string name="report_failed">Impossible d\'écrire le rapport</string>
+    <string name="report_written">Enregistré dans Android/data/…/files/%1$s/weather-plugin-report.txt</string>
+    <string name="report_share_title">Partager le rapport de débogage</string>
+    <string name="report_no_share_target">Aucune appli de partage disponible — copiez plutôt le fichier via adb</string>
+
+    <string name="setting_update_interval_title">Rechercher des mises à jour</string>
+    <string name="update_interval_never">Jamais — uniquement à ma demande</string>
+    <string name="update_interval_weekly">Chaque semaine</string>
+    <string name="update_interval_fortnightly">Toutes les deux semaines</string>
+    <string name="update_interval_monthly">Chaque mois</string>
+    <string name="setting_update_pending">v%1$s est disponible</string>
+
+    <string name="setting_update_title">Rechercher une mise à jour</string>
+    <string name="setting_update_desc">Installée : v%1$s</string>
+    <string name="update_checking">Vérification sur GitHub…</string>
+    <string name="update_check_failed">Impossible de joindre GitHub</string>
+    <string name="update_up_to_date">v%1$s est la dernière version</string>
+    <string name="update_downloading">Téléchargement de v%1$s…</string>
+    <string name="update_download_failed">Échec du téléchargement</string>
+    <string name="update_ready">v%1$s prête — confirmez l\'installation</string>
+    <string name="update_install_failed">L\'installation n\'a pas pu démarrer — essayez plutôt une installation manuelle</string>
+    <string name="update_needs_permission">Autorisation d\'installer des applis requise</string>
+    <string name="update_grant_then_retry">Autorisez cette appli à installer des applis inconnues, puis choisissez à nouveau Rechercher une mise à jour</string>
+    <string name="update_grant_manually">Accordez « installer des applis inconnues » à ce plugin dans les réglages de sécurité de votre TV, puis réessayez</string>
+
+    <string name="setting_refresh_title">Actualiser maintenant</string>
+    <string name="setting_refresh_desc">Récupérer les conditions actuelles et redessiner</string>
+
+    <string name="units_metric">Celsius, km/h</string>
+    <string name="units_imperial">Fahrenheit, mph</string>
+    <string name="default_place_label">Météo locale</string>
+
+    <string name="toast_refresh_requested">Actualisation demandée</string>
+    <string name="toast_bad_latitude">La latitude doit être comprise entre -90 et 90</string>
+    <string name="toast_bad_longitude">La longitude doit être comprise entre -180 et 180</string>
+
+    <string name="setting_background_title">Arrière-plan</string>
+    <string name="background_scene">Scène météo illustrée (hors ligne)</string>
+    <string name="background_gradient">Dégradé de couleurs uni (hors ligne)</string>
+    <string name="background_local">Vos photos sur cet appareil</string>
+    <string name="background_stock">Photos libres (Unsplash)</string>
+    <string name="background_radar">Radar de précipitations en direct</string>
+    <string name="background_pack">Pack de fonds d\'écran communautaire</string>
+    <string name="background_satellite">Satellite</string>
+    <string name="background_wind">Carte des flux de vent</string>
+    <string name="wind_legend_title">Vitesse du vent</string>
+    <string name="toast_satellite_unavailable">Aucune couverture satellite ici — retour à l\'arrière-plan par défaut. La couverture englobe les Amériques, l\'Atlantique et le Pacifique ; il existe un trou au Moyen-Orient, en Chine et en Asie du Sud-Est, faute de source gratuite.</string>
+
+    <string name="setting_pack_title">Pack de fonds d\'écran</string>
+    <string name="setting_pack_refresh_title">Actualiser la liste des packs</string>
+    <string name="setting_pack_refresh_desc">Rechercher de nouveaux packs communautaires</string>
+    <string name="pack_none_selected">Aucun sélectionné</string>
+    <string name="pack_none_available">Aucun pack pour l\'instant — actualisez la liste</string>
+    <string name="pack_unknown">Indisponible (%1$s)</string>
+    <string name="pack_kind_static">Images fixes</string>
+    <string name="pack_kind_lottie">Animé — sans affichage météo</string>
+    <string name="pack_kind_video">Vidéo — sans affichage météo</string>
+
+    <string name="toast_pick_a_pack">Choisissez un pack de fonds d\'écran ci-dessous</string>
+    <string name="toast_pack_refreshing">Recherche de packs…</string>
+    <string name="toast_pack_refreshed">Liste des packs mise à jour</string>
+    <string name="toast_pack_refresh_failed">Impossible de joindre la liste des packs</string>
+    <string name="toast_video_no_overlay">Les packs animés ne peuvent pas afficher la météo</string>
+
+    <string name="setting_unsplash_title">Clé d\'accès Unsplash</string>
+    <string name="unsplash_unset">Non défini — requis pour les photos libres</string>
+
+    <string name="setting_radar_area_title">Zone de la carte</string>
+    <string name="radar_area_wide">Large — plusieurs régions</string>
+    <string name="radar_area_regional">Régionale — régions voisines</string>
+    <string name="radar_area_state">Départementale — votre département et ses alentours</string>
+    <string name="radar_area_local">Locale — votre agglomération</string>
+
+    <string name="toast_local_folder">Placez des images ou des vidéos dans : %1$s</string>
+    <string name="toast_local_video_note">Les vidéos sont lues sans affichage météo</string>
+    <string name="toast_needs_unsplash_key">Ajoutez une clé d\'accès Unsplash pour utiliser les photos libres</string>
+</resources>
